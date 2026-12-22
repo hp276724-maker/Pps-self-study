@@ -4,10 +4,10 @@
 Welcome to my repository for the **Programming Through Problem Solving (PPS)** coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
 ## 🧑‍🎓 Student Details
-- **Student Name:** Arpit Vathare
-- **Roll Number / PRN:** 139
+- **Student Name:** Harshwardhan 
+- **Roll Number / PRN:** 51
 - **Course Name:** Programming Through Problem Solving (PPS)
-- **Branch / Department:** AIML / First Year (Division F)
+- **Branch / Department:** DS/ First Year (Division F)
 - **Academic Year:** 2026-2027
 - **GitHub:** https://github.com/hp276724-maker/Pps-self-study
 
